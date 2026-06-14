@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results-benchmark/   # RunPod benchmark-stage outputs (when they land)
+
+# NOTE: results/ is intentionally COMMITTED -- the CSVs, figures, and RESULTS.md
+# are the point of a reproducibility repo.

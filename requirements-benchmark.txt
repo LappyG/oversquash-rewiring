@@ -1,0 +1,12 @@
+# Benchmark-mode (RunPod / Linux + CUDA) extras ONLY.
+# Do NOT install these on Apple Silicon for the synthetic harness -- PyG on M1
+# is the install nightmare this project deliberately avoids. On Linux+CUDA PyG
+# installs cleanly.
+#
+# Install on top of requirements.txt:
+#   pip install -r requirements.txt -r requirements-benchmark.txt
+#
+# torch_geometric pulls torch-scatter / torch-sparse wheels matched to the CUDA
+# build; follow https://pytorch-geometric.readthedocs.io for the exact index URL
+# for your torch+CUDA combo. Pin once the RunPod image is fixed.
+torch_geometric>=2.5

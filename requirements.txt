@@ -1,0 +1,6 @@
+# Synthetic-mode dependencies only (CPU, Apple Silicon friendly).
+# Do NOT add torch_geometric / dgl here -- see requirements-benchmark.txt.
+torch==2.12.0
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.0
